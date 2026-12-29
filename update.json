@@ -1,6 +1,6 @@
 {
-    "versionCode":  48,
+    "versionCode":  49,
     "versionName":  "3.0.0",
-    "apkUrl":  "https://github.com/iraqmaxpro2/iraq-max-pro-app/releases/download/v48/iraq-max-pro-v48.apk",
-    "changelog":  "تحديث إجباري: إضافة التحكم الذكي عن بُعد للمصادر عبر GitHub، دمج مصادر البث الجديدة (دراما v13، ريزن، أوسكار، أفق) مع أولوية beIN SPORTS وتصفية ذكية، حذف سكربت الأحمد نهائياً، وحل مشاكل اتصال الأفلام والمسلسلات."
+    "apkUrl":  "https://github.com/iraqmaxpro2/iraq-max-pro-app/releases/download/v49/iraq-max-pro-v49.apk",
+    "changelog":  "تحديث مهم (Build 49): توقيع النسخة بمفتاح رسمي دائم لمنع مشكلة التحديث مستقبلاً. ملاحظة: لمستخدمي الإصدار 47 أو أقدم، يُرجى حذف النسخة القديمة مرة واحدة فقط ثم تثبيت هذه النسخة."
 }
